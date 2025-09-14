@@ -1,0 +1,238 @@
+{
+	"info": {
+		"_postman_id": "e69d5ba0-c6dd-4c39-8781-de132d0b0899",
+		"name": "dream-restaurant",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46867618",
+		"_collection_link": "https://farhaashraf.postman.co/workspace/Farha-Ashraf's-Workspace~9b7b1be3-7433-4289-8fad-462865b7f79a/collection/46867618-e69d5ba0-c6dd-4c39-8781-de132d0b0899?action=share&source=collection_link&creator=46867618"
+	},
+	"item": [
+		{
+			"name": "getAllProdect",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/allProdect",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"allProdect"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "filterWithPriceOrCalories",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/filterWithPriceOrCalories/calories",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"filterWithPriceOrCalories",
+						"calories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "filterWithCategory",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/filterWithCategory/Pizza",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"filterWithCategory",
+						"Pizza"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "allCount",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/allCount",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"allCount"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "average",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/average",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"average"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "maxPrice",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/maxPrice",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"maxPrice"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "minPrice",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/minPrice",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"minPrice"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "highCalories",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/highCalories",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"highCalories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "leastCalories",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/leastCalories",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"leastCalories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "RandomDish",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"receiverId\":4,\r\n    \"status\":\"accepted\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/RandomDish",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"RandomDish"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createProdect",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \"name\": \"Water\", \"price\": 10, \"calories\": 0, \"category\": \"Drink\" }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/createProduct",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"createProduct"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
